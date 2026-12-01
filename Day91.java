@@ -1,7 +1,8 @@
 class Day91{
   public static void main(String[]args){
-    cekLulus(Zora, 61);
+    cekLulus("Zora", 61);
     double persegi1 = hitungLuasPersegi(61);
+    System.out.println("luas persegi: "+persegi1;
   }
   static void cekLulus(String nama, int nilai){
     if(nilai<60){
