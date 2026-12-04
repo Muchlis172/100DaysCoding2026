@@ -7,7 +7,7 @@ class Day94{
     System.out.print("Say haii ke: ");
     String nama = sc.nextLine();
     
-    sapa();
+    sapa(nama);
   }
   static void sapa(String nama){
     System.out.println("Haii "+nama);
