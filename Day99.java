@@ -9,7 +9,6 @@ public class Day99 {
          for (int i = 1; i <= n; i++) {
             int jumlahFaktor = 0;
 
-            // Cek berapa banyak angka yang bisa membagi habis 'i'
             for (int j = 1; j <= i; j++) {
                 if (i % j == 0) {
                     jumlahFaktor++;
